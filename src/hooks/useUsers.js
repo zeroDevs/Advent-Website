@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import API from "../configs/api";
 
 export default function useUsers(year) {
 	const [users, setUsers] = useState([]);
@@ -13,7 +14,7 @@ export default function useUsers(year) {
 						// Do nothing, user is notified no data exists for this year
 					}
 				} else {
-					const response = await fetch("https://aocbot.zerobot.app/users");
+					const response = await fetch(`${API}users`);
 					const data = await response.json();
 					setUsers(data);
 				}

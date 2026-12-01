@@ -15,6 +15,7 @@ import {
 } from "@material-ui/core";
 
 import { useUserContext } from "../../contexts/user/user.context";
+import API from "../../configs/api";
 
 import UserRating from "../UserRating/UserRating.component";
 
@@ -87,7 +88,7 @@ function SolutionCard({
 	const handleRatings = async (event, newRating) => {
 		console.log(`Rated with value ${newRating}`);
 
-		const response = await fetch("https://aocbot.zerobot.app/solutions/vote", {
+		const response = await fetch(`${API}solutions/vote`, {
 			method: "POST",
 			headers: {
 				"Content-Type": "application/json",

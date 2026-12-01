@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import API from "../configs/api";
 
 export default function useSolutions(year) {
 	const [solutions, setSolutions] = useState([]);
@@ -9,7 +10,7 @@ export default function useSolutions(year) {
 			if (y) {
 				try {
 					const response = await fetch(
-						`https://aocbot.zerobot.app/archive/${y}`
+						`${API}archive/${y}`
 					);
 					const data = await response.json();
 					if (y === 2018) setSolutions(data.solutions);
@@ -18,7 +19,7 @@ export default function useSolutions(year) {
 					// Do nothing, user is notified no data exists for this year
 				}
 			} else {
-				const response = await fetch("https://aocbot.zerobot.app/solutions");
+				const response = await fetch(`${API}solutions`);
 				const data = await response.json();
 				setSolutions(data);
 			}

@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import API from "../configs/api";
 
 export default function useRecent() {
 	const [loved, setLoved] = useState([]);
@@ -8,7 +9,7 @@ export default function useRecent() {
 			const width = window.innerWidth < 600;
 			const qty = width ? 3 : 6;
 			const response = await fetch(
-				`https://aocbot.zerobot.app/solutions/top?qty=${qty}`
+				`${API}solutions/top?qty=${qty}`
 			);
 			const data = await response.json();
 			setLoved(data);

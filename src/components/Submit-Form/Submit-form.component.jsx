@@ -13,6 +13,7 @@ import { FormControl, MenuItem, InputLabel, Chip } from "@material-ui/core";
 import { Link } from "react-router-dom";
 import FaceIcon from "@material-ui/icons/Error";
 import { orange } from "@material-ui/core/colors";
+import API from "../../configs/api";
 
 import makeStyles from "@material-ui/core/styles/makeStyles";
 
@@ -186,7 +187,7 @@ function SubmitForm({ user }) {
 			return setIsLoading(false);
 		}
 
-		const submissionEndpoint = "https://aocbot.zerobot.app/api/submit";
+		const submissionEndpoint = `${API}api/submit`;
 		const { isSuccessful, error } = await fetch(submissionEndpoint, {
 			method: "POST",
 			headers: {

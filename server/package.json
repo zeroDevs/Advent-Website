@@ -1,0 +1,8 @@
+{
+  "name": "advent-airtable-api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  }
+}

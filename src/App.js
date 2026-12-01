@@ -20,7 +20,7 @@ import Archive from "./pages/Archive";
 import Nav from "./components/Navigation/Navigation.component";
 
 import { parseUrlParams } from "./utils/utils";
-import endPoints from "./configs/endpoints.json";
+import API from "./configs/api";
 import "./App.css";
 import ScrollToTop from "./components/ScrollToTop/ScrollToTop.component";
 
@@ -71,9 +71,7 @@ function App({ location, location: { search }, history }) {
 							from="/login"
 							component={({ location }) => {
 								window.location.replace(
-									`${endPoints.backend}${endPoints.login}${
-										location ? `?location=${location.state.from}` : ""
-									}`
+									`${API}api/login${location ? `?location=${location.state.from}` : ""}`
 								);
 								return null;
 							}}
