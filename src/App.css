@@ -3,35 +3,52 @@ html {
 	margin: 0;
 	padding: 0;
 	box-sizing: border-box;
-	height: 100vh;
+	min-height: 100%;
 }
 
 *::-webkit-scrollbar {
-	width: 7px;
+	width: 8px;
+	height: 8px;
 }
 
 *::-webkit-scrollbar-track {
-	background: rgba(0, 0, 0, 0);
+	background: rgba(7, 17, 14, 0.4);
 }
 
 *::-webkit-scrollbar-thumb {
-	box-sizing: unset;
-	background-color: #00bcd4;
-	border-radius: 3px;
-	border: 3px solid rgba(0, 0, 0, 0);
+	background: linear-gradient(180deg, #e7b008, #3ecf8e);
+	border-radius: 99px;
+	border: 2px solid rgba(7, 17, 14, 0.4);
 }
 
 main {
 	display: flex;
 	flex-direction: column;
-	height: 100vh;
+	min-height: 100vh;
 }
 
 .navbar {
-	height: 60px;
+	height: 64px;
 }
 
 .main-section {
-	margin-top: 60px;
-	height: 100vh;
+	margin-top: 64px;
+	min-height: calc(100vh - 64px);
+}
+
+.react-multi-carousel-dot-list {
+	bottom: 8px;
+}
+
+.react-multi-carousel-dot button {
+	border-color: #e7b008 !important;
+	background: transparent;
+}
+
+.react-multi-carousel-dot--active button {
+	background: #e7b008 !important;
+}
+
+.react-multi-carousel-list {
+	padding-bottom: 28px;
 }

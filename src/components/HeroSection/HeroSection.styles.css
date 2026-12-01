@@ -1,52 +1,63 @@
 /* IOS SPECIFIC CSS */
 @supports (-webkit-overflow-scrolling: touch) {
 	.root {
-		background-image: url("https://aoc.zerotomastery.io/images/advent.png");
+		background-image: linear-gradient(
+				180deg,
+				rgba(7, 17, 14, 0.72) 0%,
+				rgba(7, 17, 14, 0.28) 38%,
+				rgba(7, 17, 14, 0.82) 100%
+			),
+			url("https://aoc.zerotomastery.io/images/advent.png");
 		background-position: center center;
 		background-repeat: no-repeat;
 		background-size: cover;
 		background-attachment: fixed;
-		/* height: 100%; */
 	}
 
 	@media only screen and (max-width: 600px) {
 		.root {
-			background-image: url("https://aoc.zerotomastery.io/images/advent-mobile.png");
+			background-image: linear-gradient(
+					180deg,
+					rgba(7, 17, 14, 0.72) 0%,
+					rgba(7, 17, 14, 0.34) 42%,
+					rgba(7, 17, 14, 0.88) 100%
+				),
+				url("https://aoc.zerotomastery.io/images/advent-mobile.png");
 			background-position: center center;
 			background-repeat: no-repeat;
 			background-size: cover;
-			background-attachment: fixed;
-			/* height: 100%; */
+			background-attachment: scroll;
 		}
 	}
 }
 
 /* OTHER CSS */
 .root {
-	background-image: url("https://aoc.zerotomastery.io/images/advent.png");
+	background-image: linear-gradient(
+			180deg,
+			rgba(7, 17, 14, 0.72) 0%,
+			rgba(7, 17, 14, 0.28) 38%,
+			rgba(7, 17, 14, 0.82) 100%
+		),
+		url("https://aoc.zerotomastery.io/images/advent.png");
 	background-position: center center;
 	background-repeat: no-repeat;
 	background-size: cover;
 	background-attachment: fixed;
-	/* height: 100%; */
 }
-
-/* .content {
-	display: flex;
-	justify-content: center;
-	align-items: center;
-	 height: 100%; 
-	 position: relative; 
-	flex-direction: column;
-} */
 
 @media only screen and (max-width: 600px) {
 	.root {
-		background-image: url("https://aoc.zerotomastery.io/images/advent-mobile.png");
+		background-image: linear-gradient(
+				180deg,
+				rgba(7, 17, 14, 0.72) 0%,
+				rgba(7, 17, 14, 0.34) 42%,
+				rgba(7, 17, 14, 0.88) 100%
+			),
+			url("https://aoc.zerotomastery.io/images/advent-mobile.png");
 		background-position: center center;
 		background-repeat: no-repeat;
 		background-size: cover;
-		background-attachment: fixed;
-		/* height: 100%; */
+		background-attachment: scroll;
 	}
 }

@@ -24,11 +24,11 @@ import endPoints from "./configs/endpoints.json";
 import "./App.css";
 import ScrollToTop from "./components/ScrollToTop/ScrollToTop.component";
 
-const useStyles = makeStyles(theme => ({
+const useStyles = makeStyles({
 	root: {
-		backgroundColor: theme.palette.background.default
+		backgroundColor: "transparent"
 	}
-}));
+});
 
 function App({ location, location: { search }, history }) {
 	const classes = useStyles();

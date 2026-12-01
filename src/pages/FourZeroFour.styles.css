@@ -1,7 +1,7 @@
 /* IOS SPECIFIC CSS */
 @supports (-webkit-overflow-scrolling: touch) {
     .hero {
-        background-image: url('https://host.abdus.net/images/adventlightsout.png');
+        background-image: linear-gradient(180deg, rgba(7, 17, 14, 0.55), rgba(7, 17, 14, 0.72)), url('https://host.abdus.net/images/adventlightsout.png');
         background-position: center center;
         background-repeat: no-repeat;
         background-size: cover;
@@ -11,7 +11,7 @@
 
   @media only screen and (max-width: 600px) {
     .hero {
-        background-image: url('https://host.abdus.net/images/adventlightsout-mobile.png');
+        background-image: linear-gradient(180deg, rgba(7, 17, 14, 0.55), rgba(7, 17, 14, 0.78)), url('https://host.abdus.net/images/adventlightsout-mobile.png');
         background-position: center center;
         background-repeat: no-repeat;
         background-size: cover;
@@ -23,7 +23,7 @@
 
 /* OTHER CSS */
 .hero {
-    background-image: url('https://host.abdus.net/images/adventlightsout.png');
+    background-image: linear-gradient(180deg, rgba(7, 17, 14, 0.55), rgba(7, 17, 14, 0.72)), url('https://host.abdus.net/images/adventlightsout.png');
     background-position: center center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -34,14 +34,16 @@
 .welcomeMessage {
     text-align: center;
     font-size: 2em;
+    font-family: "Fraunces", Georgia, serif;
     display: grid;
-    grid-gap: 10px;
+    grid-gap: 12px;
     justify-content: center;
     justify-items: center;
     align-items: center;
     align-content: center;
     height: 100%;
     position: relative;
+    color: #f7f3e8;
 }
 
 .homeBtn {
@@ -49,12 +51,20 @@
 }
 
 .joke {
-    font-size: .8em;
+    font-family: "Outfit", Helvetica, Arial, sans-serif;
+    font-size: .72em;
+    max-width: 520px;
+    line-height: 1.5;
+    color: rgba(247, 243, 232, 0.86);
+    background: rgba(7, 18, 14, 0.55);
+    border: 1px solid rgba(231, 176, 8, 0.28);
+    border-radius: 20px;
+    padding: 16px 20px;
 }
 
 @media only screen and (max-width: 600px) {
     .hero {
-        background-image: url('https://host.abdus.net/images/adventlightsout-mobile.png');
+        background-image: linear-gradient(180deg, rgba(7, 17, 14, 0.55), rgba(7, 17, 14, 0.78)), url('https://host.abdus.net/images/adventlightsout-mobile.png');
         background-position: center center;
         background-repeat: no-repeat;
         background-size: cover;

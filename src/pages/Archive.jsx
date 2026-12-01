@@ -15,7 +15,7 @@ const StyledTabs = withStyles({
     "& > span": {
       maxWidth: 40,
       width: "100%",
-      backgroundColor: "#fff",
+      backgroundColor: "#e7b008",
     },
   },
 })((props) => <Tabs {...props} TabIndicatorProps={{ children: <span /> }} />);
@@ -46,14 +46,19 @@ function a11yProps(index) {
 const StyledTab = withStyles((theme) => ({
   root: {
     textTransform: "none",
-    color: theme.palette.secondary,
+    color: "#d7e3da",
     fontWeight: theme.typography.fontWeightBold,
     fontSize: theme.typography.pxToRem(15),
     marginRight: theme.spacing(1),
     "&:focus": {
       opacity: 1,
     },
+    "&$selected": {
+      color: "#e7b008",
+      opacity: 1,
+    },
   },
+  selected: {},
 }))((props) => <Tab disableRipple {...props} />);
 
 const useStyles = makeStyles((theme) => ({

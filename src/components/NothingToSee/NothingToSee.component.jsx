@@ -15,18 +15,26 @@ const useStyles = makeStyles((theme) => ({
 	Content: {
 		display: "flex",
 		flexDirection: "column",
-		background: "#424242",
-		padding: "50px 150px",
-		borderRadius: "5px",
-		border: "1px solid #5b5b5b",
-		boxShadow: "5px 5px 3px 0px rgba(0,0,0,0.5)"
+		alignItems: "center",
+		textAlign: "center",
+		background: "rgba(16, 33, 26, 0.92)",
+		padding: theme.spacing(6, 8),
+		borderRadius: 24,
+		border: "1px solid rgba(231, 176, 8, 0.22)",
+		boxShadow: "0 18px 40px rgba(0,0,0,0.35)",
+		[theme.breakpoints.down("xs")]: {
+			padding: theme.spacing(4, 3),
+			margin: theme.spacing(0, 2)
+		}
 	},
 	CircularProgress: {
 		margin: "auto"
 	},
 	year: {
-		color: "#455dd3",
-		fontWeight: "bold"
+		color: "#e7b008",
+		fontFamily: '"Fraunces", Georgia, serif',
+		fontWeight: 560,
+		marginTop: theme.spacing(1)
 	}
 }));
 

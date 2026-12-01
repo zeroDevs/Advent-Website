@@ -21,19 +21,24 @@ const useStyles = makeStyles(theme => ({
   },
   contents: {
     "& > h3": {
-      marginBottom: "-10px"
+      marginTop: theme.spacing(3),
+      marginBottom: theme.spacing(1),
+      fontFamily: '"Fraunces", Georgia, serif',
+      fontWeight: 560,
+      color: "#f7f3e8"
     },
     "& > p": {
-      color: "#b5b5b5",
-      lineHeight: "18px",
-      marginBottom: "30px"
+      color: "#c5d2c8",
+      lineHeight: 1.7,
+      marginBottom: theme.spacing(2),
+      fontSize: "1.05rem"
     },
     "& > hr": {
       width: "30%",
-      borderColor: "#5b5a5a"
+      borderColor: "rgba(231, 176, 8, 0.35)"
     },
     "& a:link, a:visited": {
-      color: "#fff"
+      color: "#e7b008"
     }
   }
 }));

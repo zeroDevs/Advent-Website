@@ -7,8 +7,11 @@ import data from "./contributors.json";
 
 const useStyles = makeStyles(theme => ({
 	contributorsContainer: {
-		backgroundColor: theme.palette.background.paper,
-		padding: theme.spacing(4, 0)
+		background:
+			"linear-gradient(180deg, rgba(16, 40, 28, 0.9), rgba(7, 17, 14, 0.2))",
+		padding: theme.spacing(6, 0),
+		borderTop: "1px solid rgba(231, 176, 8, 0.16)",
+		borderBottom: "1px solid rgba(231, 176, 8, 0.16)"
 	},
 	cardContainer: {
 		display: "flex",

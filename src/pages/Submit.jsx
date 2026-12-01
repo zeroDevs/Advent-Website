@@ -15,11 +15,13 @@ const useStyles = makeStyles(theme => ({
 		display: "flex"
 	},
 	form: ({ isMobile }) => ({
-		backgroundColor: theme.palette.background.paper,
+		backgroundColor: "rgba(16, 33, 26, 0.92)",
+		border: "1px solid rgba(231, 176, 8, 0.22)",
+		boxShadow: "0 24px 60px rgba(0, 0, 0, 0.32)",
 		display: "flex",
 		flexDirection: "column",
-		...theme.shape,
-		padding: theme.spacing(2, 4),
+		borderRadius: 24,
+		padding: theme.spacing(3, 4),
 		position: "relative",
 		margin: "auto",
 		minWidth: `${isMobile ? "auto" : "600px"}`,

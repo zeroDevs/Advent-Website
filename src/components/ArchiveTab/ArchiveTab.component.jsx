@@ -43,10 +43,10 @@ const useStyles = makeStyles((theme) => ({
 		margin: theme.spacing(0, 2)
 	},
 	circularProgress: {
-		color: "#fff",
+		color: "#e7b008",
 		margin: "auto",
 		borderRadius: "50%",
-		boxShadow: "0 0 20px 5px rgba(255, 255, 255, .45)",
+		boxShadow: "0 0 20px 5px rgba(231, 176, 8, .28)",
 	},
 }));
 

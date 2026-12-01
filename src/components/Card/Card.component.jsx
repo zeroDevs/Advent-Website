@@ -20,13 +20,16 @@ import UserRating from "../UserRating/UserRating.component";
 
 const useStyles = makeStyles((theme) => ({
 	root: {
-		width: theme.spacing(30),
-		height: theme.spacing(52),
-		margin: theme.spacing(1),
-		position: "relative"
+		width: theme.spacing(32),
+		minHeight: theme.spacing(52),
+		height: "auto",
+		margin: theme.spacing(1.25),
+		position: "relative",
+		overflow: "hidden"
 	},
 	cardMedia: {
-		minHeight: 200
+		height: 210,
+		objectFit: "cover"
 	},
 	relativeContainer: {
 		position: "relative"
@@ -37,13 +40,17 @@ const useStyles = makeStyles((theme) => ({
 		left: theme.spacing(1)
 	},
 	dayContainer: {
-		border: `1px solid ${theme.palette.common.white}`,
-		marginBottom: theme.spacing(1),
-		borderRadius: theme.shape.borderRadius,
-		padding: theme.spacing(0.5)
+		border: "1px solid rgba(231, 176, 8, 0.45)",
+		background: "rgba(231, 176, 8, 0.12)",
+		marginBottom: theme.spacing(1.5),
+		borderRadius: 999,
+		padding: theme.spacing(0.6, 1),
+		letterSpacing: "0.12em",
+		textTransform: "uppercase"
 	},
 	imgContainer: {
-		minHeight: 200
+		minHeight: 210,
+		background: "rgba(0, 0, 0, 0.25)"
 	}
 }));
 

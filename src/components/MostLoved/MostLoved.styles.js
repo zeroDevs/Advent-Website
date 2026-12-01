@@ -6,7 +6,8 @@ export const useStyles = makeStyles(theme => ({
 		display: "flex",
 		flexDirection: "column",
 		textAlign: "center",
-		background: "#282828"
+		background:
+			"linear-gradient(180deg, rgba(16, 40, 28, 0.72), rgba(7, 17, 14, 0))"
 	},
 	solutionsContainer: {
 		marginTop: "50px",

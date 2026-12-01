@@ -16,21 +16,25 @@ import {
 
 const useStyles = makeStyles(theme => ({
 	root: {
-		width: theme.spacing(30),
+		width: theme.spacing(32),
 		height: "auto",
-		margin: theme.spacing(1),
-		position: "relative"
+		margin: theme.spacing(1.25),
+		position: "relative",
+		overflow: "hidden"
 	},
 	cardMedia: {
-		minHeight: 200
+		minHeight: 210,
+		objectFit: "cover"
 	},
 	relativeContainer: {
 		position: "relative"
 	},
 	pointsContainer: {
-		border: `1px solid ${theme.palette.common.white}`,
-		borderRadius: theme.shape.borderRadius,
-		padding: theme.spacing(0.5)
+		border: "1px solid rgba(231, 176, 8, 0.45)",
+		background: "rgba(231, 176, 8, 0.12)",
+		borderRadius: 999,
+		padding: theme.spacing(0.7, 1),
+		letterSpacing: "0.04em"
 	},
 	flexContainer: {
 		display: "flex",
@@ -59,8 +63,8 @@ const useStyles = makeStyles(theme => ({
 		right: 15
 	},
 	title: {
-    color: "#2196f3"
-  }
+		color: "#f7f3e8"
+	}
 }));
 
 function UserCard({ avatarUrl, username, langArray, point, isZTM, index, ...props }) {

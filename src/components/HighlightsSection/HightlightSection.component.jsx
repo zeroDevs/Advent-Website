@@ -31,7 +31,7 @@ function HiglightsSection({ data }) {
 
 	return (
 		<Fragment>
-			<Typography className={classes.title} variant="h3" color="textSecondary">
+			<Typography className={classes.title} variant="h3" color="textPrimary">
 				{radioValue} Submissions
 			</Typography>
 			<div className={classes.radio}>

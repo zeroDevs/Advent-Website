@@ -1,29 +1,30 @@
 import React from "react";
 import { makeStyles, withStyles } from "@material-ui/core/styles";
-import { pink, blue } from "@material-ui/core/colors";
 import Radio from "@material-ui/core/Radio";
 
 export const useStyles = makeStyles(theme => ({
 	title: {
-		padding: "50px 0 20px 0",
-		textAlign: "center"
+		padding: "72px 16px 12px",
+		textAlign: "center",
+		color: "#f7f3e8"
 	},
 	radio: {
 		display: "flex",
-		justifyContent: "center"
+		justifyContent: "center",
+		color: "#f7f3e8"
 	},
 	solutionsContainer: {
-		marginTop: "50px",
-		marginBottom: "80px"
+		marginTop: theme.spacing(4),
+		marginBottom: theme.spacing(10)
 	}
 }));
 
 export const PinkRadio = withStyles({
 	root: {
-		color: pink[400],
+		color: "#e7b008",
 		marginLeft: "5px",
 		"&$checked": {
-			color: pink[600]
+			color: "#e7b008"
 		}
 	},
 	checked: {}
@@ -31,10 +32,10 @@ export const PinkRadio = withStyles({
 
 export const BlueRadio = withStyles({
 	root: {
-		color: blue[400],
+		color: "#3ecf8e",
 		marginRight: "5px",
 		"&$checked": {
-			color: blue[600]
+			color: "#3ecf8e"
 		}
 	},
 	checked: {}

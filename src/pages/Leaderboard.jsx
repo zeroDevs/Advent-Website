@@ -46,10 +46,12 @@ const useStyles = makeStyles(theme => ({
 		margin: theme.spacing(1)
 	},
 	controlls: {
-		margin: theme.spacing(4, 0),
-		width: "250px",
-		marginLeft: "auto",
-		marginRight: "auto"
+		margin: theme.spacing(4, "auto", 3),
+		width: "min(280px, calc(100% - 32px))",
+		padding: theme.spacing(1.5, 1, 1),
+		borderRadius: 24,
+		background: "rgba(16, 33, 26, 0.8)",
+		border: "1px solid rgba(231, 176, 8, 0.16)"
 	},
 	loading: {
 		display: "flex",

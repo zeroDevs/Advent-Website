@@ -74,17 +74,17 @@ const useStyles = makeStyles((theme) => ({
 		margin: "10px 20px 10px 0",
 		textAlign: "center",
 		lineHeight: "50px",
-		color: "rgba(0, 0, 0, 0.87)",
-		background: "#00bcd4",
-		borderRadius: "5px",
+		color: "#042116",
+		background: "#3ecf8e",
+		borderRadius: "14px",
 		transition: "all 0.2s",
 		textDecoration: "none",
-		boxShadow: "0px 5px 0px 0px #1E8185",
+		boxShadow: "0px 5px 0px 0px #1d7a52",
 
 		"&:hover": {
 			marginTop: "15px",
 			marginBottom: "5px",
-			boxShadow: "0px 0px 0px 0px #1E8185"
+			boxShadow: "0px 0px 0px 0px #1d7a52"
 		}
 	},
 	welcomeMessage: {

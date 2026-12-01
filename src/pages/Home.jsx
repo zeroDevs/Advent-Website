@@ -16,46 +16,68 @@ import GlobalStats from "../components/GlobalStats/global-stats.component";
 const useStyles = makeStyles((theme) => ({
 	root: {},
 	hero: ({ isMobile }) => ({
-		height: `${isMobile ? "200%" : "100%"}`,
+		minHeight: isMobile ? "auto" : "calc(100vh - 64px)",
 		display: "flex",
 		flexDirection: "column",
-		"&> *": {
-			flexBasis: 0,
-			flexGrow: 1
-		}
+		justifyContent: "center",
+		alignItems: "stretch",
+		padding: theme.spacing(isMobile ? 4 : 6, 2, 3),
+		boxSizing: "border-box"
 	}),
 	welcomeMessage: {
-		...theme.typography.h3,
+		width: "min(760px, 100%)",
+		margin: "0 auto",
 		textAlign: "center",
-		fontSize: "2em",
 		display: "flex",
 		justifyContent: "center",
 		alignItems: "center",
-		/* height: 100%; */
-		/* position: relative; */
-		flexDirection: "column"
+		flexDirection: "column",
+		padding: theme.spacing(4, 3),
+		borderRadius: 28,
+		background: "rgba(7, 18, 14, 0.58)",
+		border: "1px solid rgba(231, 176, 8, 0.32)",
+		boxShadow: "0 24px 70px rgba(0, 0, 0, 0.35)",
+		backdropFilter: "blur(10px)"
 	},
+	kicker: {
+		fontSize: "0.78rem",
+		letterSpacing: "0.28em",
+		textTransform: "uppercase",
+		color: "#e7b008",
+		marginBottom: theme.spacing(1.5)
+	},
+	title: ({ isMobile }) => ({
+		fontFamily: '"Fraunces", Georgia, serif',
+		fontWeight: 560,
+		fontSize: isMobile ? "2.5rem" : "4.4rem",
+		lineHeight: 0.98,
+		color: "#f7f3e8"
+	}),
 	year: {
-		color: "yellow"
+		color: "#e7b008",
+		fontStyle: "italic"
+	},
+	tagline: {
+		marginTop: theme.spacing(2),
+		maxWidth: 460,
+		color: "rgba(247, 243, 232, 0.84)",
+		fontSize: "1.05rem",
+		lineHeight: 1.5
 	},
 	buttonRow: {
-		display: "grid",
-		gridTemplateColumns: "1fr 1fr",
+		display: "flex",
+		flexWrap: "wrap",
 		justifyContent: "center",
-		marginTop: ".5rem",
+		marginTop: theme.spacing(3),
 		"& > *": {
-			margin: "0 .25rem"
+			margin: theme.spacing(0.5)
 		}
 	},
-	stats: ({ isMobile }) =>
-		isMobile
-			? {
-					background: "rgba(15,15,35,.7)"
-			  }
-			: {
-					position: "absolute",
-					bottom: theme.spacing(4)
-			  }
+	stats: {
+		alignSelf: "stretch",
+		width: "100%",
+		marginTop: theme.spacing(4)
+	}
 }));
 
 function Home({ location: { search } }) {
@@ -71,15 +93,20 @@ function Home({ location: { search } }) {
 			<MetaTags />
 			<HeroSection className={classes.hero}>
 				<div className={classes.welcomeMessage}>
-					<div>Zero-to-Mastery</div>
-					<div>
+					<div className={classes.kicker}>Zero to Mastery</div>
+					<div className={classes.title}>
 						Advent of Code{" "}
 						<span className={classes.year}>{year || currentYear}</span>
+					</div>
+					<div className={classes.tagline}>
+						A gathering place for community solutions, favourite write-ups,
+						and the December leaderboard.
 					</div>
 					<div className={classes.buttonRow}>
 						<Button
 							variant="contained"
 							color="secondary"
+							size="large"
 							to={`/about${param}`}
 							component={Link}
 						>
@@ -88,6 +115,7 @@ function Home({ location: { search } }) {
 						<Button
 							variant="contained"
 							color="primary"
+							size="large"
 							to={`/solutions${param}`}
 							component={Link}
 						>

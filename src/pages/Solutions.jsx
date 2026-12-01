@@ -61,10 +61,12 @@ const useStyles = makeStyles(theme => ({
 		margin: theme.spacing(1)
 	},
 	controlls: {
-		margin: theme.spacing(4, 0),
-		width: "250px",
-		marginLeft: "auto",
-		marginRight: "auto"
+		margin: theme.spacing(4, "auto", 3),
+		width: "min(420px, calc(100% - 32px))",
+		padding: theme.spacing(1.5, 1, 1),
+		borderRadius: 24,
+		background: "rgba(16, 33, 26, 0.8)",
+		border: "1px solid rgba(231, 176, 8, 0.16)"
 	},
 	loading: {
 		display: "flex",
@@ -72,10 +74,10 @@ const useStyles = makeStyles(theme => ({
 		margin: theme.spacing(0, 2)
 	},
 	circularProgress: {
-		color: "#fff",
+		color: "#e7b008",
 		margin: "auto",
 		borderRadius: "50%",
-		boxShadow: "0 0 20px 5px rgba(255, 255, 255, .45)",
+		boxShadow: "0 0 20px 5px rgba(231, 176, 8, .28)",
 	},
 }));
 

@@ -6,9 +6,10 @@ import { Avatar, Card, CardActions, CardHeader } from "@material-ui/core";
 const useStyles = makeStyles(theme => ({
 	card: {
 		width: theme.spacing(40),
-		padding: theme.spacing(1),
-		margin: theme.spacing(1),
-		backgroundColor: theme.palette.background.default
+		padding: theme.spacing(2, 1, 1),
+		margin: theme.spacing(1.25),
+		background:
+			"linear-gradient(180deg, rgba(20, 42, 32, 0.96), rgba(10, 24, 18, 0.96))"
 	},
 	avatar: {
 		height: theme.spacing(30),
