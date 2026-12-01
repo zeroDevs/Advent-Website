@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import API from "../configs/api";
 
 export default function useRecent() {
 	const [recent, setRecent] = useState([]);
@@ -8,7 +9,7 @@ export default function useRecent() {
 			const width = window.innerWidth < 600;
 			const qty = width ? 3 : 6;
 			const response = await fetch(
-				`https://aocbot.zerobot.app/solutions/recent?qty=${qty}`
+				`${API}solutions/recent?qty=${qty}`
 			);
 			const data = await response.json();
 			setRecent(data);
